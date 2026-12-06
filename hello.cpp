@@ -23,6 +23,5 @@ int main()
     int arr[] = {10 , 20 , 30 , 40};
     int size = sizeof(arr) / sizeof(arr[0]);
     sort(arr , size);
-    asadads;
     return 0;
 }

@@ -9,7 +9,8 @@ void sort(int arr[] , int size)
     {
         for(int j=0;j<size-i-1;j++)
         {
-            if(arr[j] > arr[j+1])
+		//小张修改排序代码，从小到大
+            if(arr[j] < arr[j+1])
             {
                 temp = arr[j];
                 arr[j] = arr[j+1];

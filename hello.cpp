@@ -20,6 +20,7 @@ void sort(int arr[] , int size)
 
 int main()
 {
+	//小张添加注释
     int arr[] = {10 , 20 , 30 , 40};
     int size = sizeof(arr) / sizeof(arr[0]);
     sort(arr , size);
